@@ -5,7 +5,7 @@
     "shop": true,
     "black": true
   },
-  "buy_bundle_if_it_has_wanted_item": true,
+  "buy_bundle_if_it_has_wanted_item": false,
   "black_market_priority": [
     "rarity_voidborne",
   ],
